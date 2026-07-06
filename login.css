@@ -1,0 +1,325 @@
+/* ==========================================
+   VITAVEND BARANGAY HEALTH SYSTEM
+   LOGIN PAGE
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(46,125,50,.75),
+        rgba(46,125,50,.75)
+    ),
+    url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=80");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+
+/* ==========================
+   LOGIN CARD
+========================== */
+
+.login-container{
+
+    width:420px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:40px 35px;
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0 10px 40px rgba(0,0,0,.30);
+
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:contain;
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+.login-container h1{
+
+    font-size:48px;
+
+    margin-bottom:5px;
+
+    font-weight:700;
+
+}
+
+/* ==========================
+   SUBTITLE
+========================== */
+
+.subtitle{
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+    opacity:.95;
+
+}
+
+/* ==========================
+   QUOTE
+========================== */
+
+.quote{
+
+    margin-bottom:25px;
+
+    line-height:1.8;
+
+}
+
+.quote p{
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.quote small{
+
+    font-size:14px;
+
+}
+
+/* ==========================
+   INPUTS
+========================== */
+
+.login-container input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+/* ==========================
+   LOGIN BUTTON
+========================== */
+
+.login-btn{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    background:linear-gradient(
+        135deg,
+        #43A047,
+        #2E7D32
+    );
+
+    transition:.3s;
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+}
+
+/* ==========================
+   DIVIDER
+========================== */
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    text-align:center;
+
+    margin:20px 0;
+
+}
+
+.divider::before,
+
+.divider::after{
+
+    content:"";
+
+    flex:1;
+
+    border-bottom:1px solid rgba(255,255,255,.35);
+
+}
+
+.divider span{
+
+    padding:0 15px;
+
+    font-size:13px;
+
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+.login-container p{
+
+    margin-top:15px;
+
+}
+
+.login-container a{
+
+    color:white;
+
+    font-weight:bold;
+
+    text-decoration:none;
+
+}
+
+.login-container a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ==========================
+   FORGOT PASSWORD
+========================== */
+
+.forgot-password{
+
+    margin-top:15px;
+
+    font-size:13px;
+
+    opacity:.9;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+
+    margin-top:30px;
+
+    color:white;
+
+    text-align:center;
+
+    font-size:14px;
+
+    line-height:1.7;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:500px){
+
+.login-container{
+
+    width:92%;
+
+    padding:30px 20px;
+
+}
+
+.login-container h1{
+
+    font-size:34px;
+
+}
+
+.logo{
+
+    width:90px;
+
+    height:90px;
+
+}
+
+.subtitle{
+
+    font-size:16px;
+
+}
+
+.quote p{
+
+    font-size:15px;
+
+}
+
+}

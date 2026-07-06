@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Consultation</title>
+</head>
+<body>
+    <h2>Add Consultation</h2>
+     <form action="add_consultation.php" method="POST">
+        <label>Patient ID:</label><br>
+        <input type="number" name="patient_id" required><br><br>
+        <label>Consult ID:</label><br>
+        <input type="text" name="consult_id" required><br><br>
+        <label>Diagnosis:</label><br>
+        <input type="text" name="diagnosis" required><br><br>
+        <label>Address:</label><br>
+        <textarea name="address" required></textarea><br><br>
+        <label>Notes:</label><br>
+        <textarea name="notes" required></textarea><br><br>
+        <button type="submit">Save Consultation</button>
+    </form>
+</body>
+</html>
